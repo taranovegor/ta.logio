@@ -1,0 +1,20 @@
+{
+    "name": "taranovegor/ta.logio",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Yehor Taranov",
+            "email": "dev@taranovegor.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=5.4"
+    }
+}
